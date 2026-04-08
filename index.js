@@ -10,8 +10,8 @@ const API_URL = "https://secrets-api.appbrewery.com/";
 let content;
 
 //TODO 1: Fill in your values for the 3 types of auth.
-const yourUsername = process.env.USERNAME;
-const yourPassword = process.env.PASSWORD;
+const yourUsername = process.env.PROJECT_USERNAME;
+const yourPassword = process.env.PROJECT_PASSWORD;
 const yourAPIKey = process.env.API_KEY;
 const yourBearerToken = process.env.BEARER_TOKEN;
 
